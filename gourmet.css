@@ -1,0 +1,280 @@
+body{
+    margin:0px;
+}
+.header{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.10);
+    height:50px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+}
+/* .header-fixed{
+    display: flex;
+    position: fixed;
+    width: 100%;
+   
+} */
+.nav{
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+    /* position:fixed; */
+    
+}
+.nav a{
+    text-decoration: none;
+    margin-right: 10px;
+    color:black;
+    /* position:fixed; */
+}
+.main{
+    display:block;
+    justify-content: center;
+    width:100%;
+    text-align: center;
+}
+.menu{
+    display:block;
+    justify-content: center;
+    text-align: center;
+    margin: 60px 60px;
+}
+.welcome{
+    margin: 70px 70px;
+}
+.welcome-text{
+    color: #ffffff;
+   text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+}
+
+.PT-sans{
+    font-family: "PT Sans", sans-serif;
+    font-weight: 700;
+}
+.PT-sans-header{
+    font-family: "PT Sans", sans-serif;
+    font-weight: 700;
+    font-size: medium;
+}
+.PT-sans-small{
+    font-family: "PT Sans", sans-serif;
+    font-weight: 700;
+    font-size: larger;
+}
+.PT-sans-faint{
+    font-family: "PT Sans", sans-serif;
+    font-weight: 200;
+    font-size: medium;
+    color: #5f5e5e;
+}
+.PT-sans-contents{
+    font-family: "PT Sans", sans-serif;
+    font-weight: 700;
+    font-size: medium;
+}
+.Archivo{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 600;
+    font-size: 250%;
+}
+/* .Archivo-small{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 100;
+    font-size: 20px;
+} */
+.reserve {
+    font-size:15px;
+    width: 150px;
+    height: 40px;
+    padding: 5px 5px;
+    background-color: #e67e22;
+    border: none;
+    margin-bottom: 10%;
+    border-radius: 5px;
+}
+.reserve-now{
+    font-size:15px;
+    width: 150px;
+    height: 40px;
+    color:#fdffff;
+    background-color: #e67e22;
+    border: none;
+    margin-right:400px;
+    border-radius: 5px;
+}
+.reserve a{
+    color:#fdffff;
+    
+}
+.featured{
+    color:#e67e22;
+    font-size:xx-large;
+}
+ .section{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+ .section-chef{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+}
+.img{
+    background-image: url("G-images/beef steak.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+
+.Salmon{
+    background-image: url("G-images/salmon.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.vegan{
+    background-image: url("G-images/vegan salad.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.male-chef{
+    background-image: url("G-images/male chef.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    height: 200px;
+    text-align:center;
+
+}
+.female-chef{
+    background-image: url("G-images/female chef.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    height: 200px;
+    text-align:center;
+
+}
+.beef-chef{
+    display:flex;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column;
+    width: 200px;
+}
+.beef{
+    display:flex;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column;
+    width: 400px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.12);
+    margin-bottom: 30px;
+    cursor: pointer;
+    flex-wrap: wrap;
+    position:relative;
+}
+.beef-text{
+    color:#e67e22;
+}
+.beef::before{
+    content:"";
+    height:100%;
+    width:0px;
+    position:absolute;
+    background-color:rgba(243, 122, 10, 0.6);
+    border-radius:16px;
+    transition:width 0.5s;
+    z-index:2;
+    opacity: 5;
+}
+.beef:hover::before{
+    width:100%;
+    
+}
+.beef:hover .beef-text {
+    padding-top: 0px;
+    
+}
+/* rgb(235,140,34) */
+.beef:hover .img{
+    scale:1.1;
+}
+.beef:hover .Salmon{
+    scale:1.1;
+}
+.beef:hover .vegan{
+    scale:1.1;
+}.beef:hover .pasta{
+    scale:1.1;
+}
+
+
+.pasta{
+    background-image: url("G-images/pasta.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+}
+.beef-a{
+    display:flex;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column;
+    width: 300px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.12);
+    margin-bottom: 30px;
+    position:relative;
+}
+.beef-a::before{
+    content:"";
+    height:100%;
+    width:0px;
+    position:absolute;
+    background-color:rgba(243, 122, 10, 0.6);
+    border-radius:16px;
+    transition:width 0.5s;
+    z-index:2;
+    opacity: 5;
+}
+.beef-a:hover::before{
+    width:100%;
+    
+}
+input{
+    width:40%;
+    padding: 12px;
+    box-sizing: border-box;
+}
+/* .textbox{
+    height: 50px;
+} */
+
+.footer{
+    display: flex;
+    background-color: #333333;
+    height:150px;
+    color:#fdffff;
+    width:100%;
+}
+.footer-text{
+    margin-top: 10px;
+}
